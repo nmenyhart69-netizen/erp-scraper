@@ -13,3 +13,7 @@ Configure your ERP connection settings, then run the scraper to extract data.
 ## Contributing
 
 Pull requests are welcome. Please open an issue first to discuss any major changes.
+
+## License
+
+MIT
